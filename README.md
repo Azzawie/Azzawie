@@ -2,9 +2,9 @@
 
 # Mustafa Azzawie
 
-**Senior Software Engineer · Product Builder · Problem Solver**
+**Senior Software Engineer · Research-Driven Builder · Entrepreneur**
 
-I turn complex problems into clear, maintainable software and practical products.
+I combine disciplined inquiry with entrepreneurial execution to turn complex ideas into clear, useful products.
 
 [![Website](https://img.shields.io/badge/Website-azzawie.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://azzawie.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mustafa_Azzawie-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mustafa-azzawie-11bb2a131/)
@@ -13,17 +13,17 @@ I turn complex problems into clear, maintainable software and practical products
 
 ## About me
 
-I am a senior software engineer focused on production software, open-source systems, and useful automation.
+I am a senior software engineer and entrepreneur who approaches technology as both a craft and a field of study. I pair rigorous research with hands-on product development to understand difficult problems, test assumptions, and build durable solutions.
 
-I enjoy reducing ambiguous problems to simple systems and building tools that make people more effective. I value thoughtful architecture, clean code, and solutions that remain understandable as they grow.
+Continuous academic study sharpens how I reason about architecture, emerging technologies, and system behavior. An entrepreneurial mindset keeps that work grounded in real needs, measurable value, and decisive execution.
 
 ## What I focus on
 
-- Building reliable, maintainable web applications and APIs
-- Designing practical developer tooling and automation
-- Working with open-source systems and communities
-- Turning business needs into focused, dependable products
-- Improving systems through clear architecture and continuous refinement
+- Engineering reliable, maintainable web applications and APIs
+- Conducting focused technical research before key design decisions
+- Translating research and market insight into practical products
+- Creating developer tooling and automation that improve how people work
+- Advancing ideas through open-source collaboration and continuous study
 
 ## Technical interests
 
@@ -46,5 +46,5 @@ I enjoy reducing ambiguous problems to simple systems and building tools that ma
 ---
 
 <div align="center">
-  <sub>Build clearly. Keep learning. Share what works.</sub>
+  <sub>Study deeply. Build deliberately. Create lasting value.</sub>
 </div>
