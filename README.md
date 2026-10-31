@@ -2,29 +2,28 @@
 
 # Mustafa Azzawie
 
-**Senior Software Engineer · Computer Science Faculty · Builder**
+**Senior Software Engineer · Product Builder · Problem Solver**
 
-I turn complex systems into clear, maintainable software—and bring real-world engineering practice into the classroom.
+I turn complex problems into clear, maintainable software and practical products.
 
 [![Website](https://img.shields.io/badge/Website-azzawie.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://azzawie.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mustafa_Azzawie-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mustafa-azzawie-11bb2a131/)
-[![NEIU](https://img.shields.io/badge/NEIU-Faculty_Profile-C9A227?style=for-the-badge&logo=academia&logoColor=white)](https://www.neiu.edu/faculty/mustafa-azzawie)
 
 </div>
 
 ## About me
 
-I am a senior software engineer and an adjunct faculty member in Computer Science at [Northeastern Illinois University](https://www.neiu.edu/faculty/mustafa-azzawie). My work sits at the intersection of production software, open source, and teaching.
+I am a senior software engineer focused on production software, open-source systems, and useful automation.
 
-I enjoy reducing ambiguous problems to simple systems, building tools that make people more effective, and helping the next generation of engineers understand not only how software works, but why sound engineering choices matter.
+I enjoy reducing ambiguous problems to simple systems and building tools that make people more effective. I value thoughtful architecture, clean code, and solutions that remain understandable as they grow.
 
 ## What I focus on
 
 - Building reliable, maintainable web applications and APIs
 - Designing practical developer tooling and automation
 - Working with open-source systems and communities
-- Exploring applied AI, machine learning, data mining, and the Internet of Things
-- Teaching software engineering through concrete, real-world examples
+- Turning business needs into focused, dependable products
+- Improving systems through clear architecture and continuous refinement
 
 ## Technical interests
 
@@ -38,21 +37,11 @@ I enjoy reducing ambiguous problems to simple systems, building tools that make 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111827)
 ![n8n](https://img.shields.io/badge/Automation-n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
-## Teaching and education
-
-- **Adjunct Faculty, Computer Science** — Northeastern Illinois University
-- **Course:** CS-334 Open Source Systems
-- **M.S., Computer Science** — Northeastern Illinois University, Chicago
-- **B.S., Electrical Engineering** — Al-Mustansiriyah University, Iraq
-
-My engineering background shapes how I approach software: understand the system, make the design intentional, and keep the result simple enough to explain.
-
 ## Around the web
 
 - Explore my work and notes on [GitHub](https://github.com/Azzawie) and [GitHub Gists](https://gist.github.com/Azzawie)
 - Read more about my professional work at [azzawie.com](https://azzawie.com)
 - Connect with me on [LinkedIn](https://www.linkedin.com/in/mustafa-azzawie-11bb2a131/)
-- View my [NEIU faculty profile](https://www.neiu.edu/faculty/mustafa-azzawie)
 
 ---
 
